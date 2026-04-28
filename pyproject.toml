@@ -1,0 +1,11 @@
+[project]
+name = "openlip-dg"
+version = "0.1.0"
+description = "A lightweight cross-domain lip-reading research skeleton with deep supervision and GRL adaptation."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Zhijin Gao" }]
+
+[tool.setuptools]
+packages = ["openlip_dg", "openlip_dg.models", "openlip_dg.data", "openlip_dg.preprocess", "openlip_dg.utils"]

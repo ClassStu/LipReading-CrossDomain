@@ -1,0 +1,3 @@
+video_path,text,speaker_id
+roi_samples/sample_0001.npy,明天下午两点开会,0
+roi_samples/sample_0002.npy,欢迎使用唇语识别系统,1

@@ -1,0 +1,30 @@
+seed: 42
+
+data:
+  train_manifest: data/manifest.example.csv
+  val_manifest: data/manifest.example.csv
+  vocab_path: data/vocab.txt
+  roi_size: 96
+
+model:
+  vocab_size: 128
+  input_channels: 1
+  hidden_dim: 128
+  num_layers: 4
+  num_heads: 4
+  ff_expansion: 4
+  conv_kernel_size: 15
+  dropout: 0.1
+  aux_layers: [2, 3]
+  num_speakers: 8
+
+training:
+  batch_size: 2
+  epochs: 2
+  lr: 0.0005
+  blank_id: 0
+  aux_base_weight: 0.25
+  aux_decay: 0.7
+  speaker_adv_weight: 0.05
+  grl_warmup_epochs: 1
+  grl_max_weight: 0.005
